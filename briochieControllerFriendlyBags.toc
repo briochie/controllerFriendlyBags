@@ -1,0 +1,29 @@
+## Interface: 16001
+## Title: briochie Controller Friendly Bags
+## Notes: Replaces the bags with one item list in bag order, filtered by item-type tabs. Works with a controller and with the mouse.
+## Author: briochie
+## Version: 0.3.18
+## SavedVariables: briochieControllerFriendlyBagsDB
+## SavedVariablesPerCharacter: briochieControllerFriendlyBagsCharDB
+
+Locales/enUS.lua
+Core.lua
+Data/ItemTypes.lua
+Data/Scan.lua
+Data/NewItems.lua
+Data/Lists.lua
+UI/Constants.lua
+UI/Widgets.lua
+UI/State.lua
+UI/SecureController.lua
+UI/Tabs.lua
+UI/Rows.lua
+UI/Tooltips.lua
+UI/ListView.lua
+UI/Footer.lua
+UI/Window.lua
+Combat.lua
+Popups.lua
+Nav.lua
+BagHooks.lua
+Settings.lua
