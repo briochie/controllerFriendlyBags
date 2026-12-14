@@ -13,7 +13,7 @@ The author designed the addon, made the design decisions, and tested it in the g
 the code, the documentation and the version history up to the first commit of this repository.
 Changes made after that are noted here as the project goes on.
 
-Manual code changes wee not made until versions after 0.3.18.
+Manual code changes were not made until versions after 0.3.18.
 
 ## Install
 
